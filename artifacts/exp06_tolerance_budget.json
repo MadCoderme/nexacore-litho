@@ -1,0 +1,36 @@
+{
+  "n_mc_trials": 200,
+  "decenter_tol_um": 25.0,
+  "spacing_tol_um": 25.0,
+  "tilt_tol_deg": 0.015,
+  "interferometer_noise_nm": 3.0,
+  "active_compensators": [
+    "M2",
+    "Barrel_Z"
+  ],
+  "dof_names": [
+    "Barrel_Z_dz_um",
+    "M2_dx_um",
+    "M2_dy_um",
+    "M2_dz_um",
+    "M2_rx_mdeg",
+    "M2_ry_mdeg"
+  ],
+  "jacobian_shape": [
+    60,
+    6
+  ],
+  "svd_condition_number": 58.20343537878937,
+  "yield_as_built_pct": 10.0,
+  "yield_post_align_pct": 100.0,
+  "p95_trans_stroke_um": 83.73934999999994,
+  "p95_tilt_stroke_deg": 0.024718550000000002,
+  "median_post_align_wfe_nm": 13.33006785391826,
+  "gate_statuses": {
+    "mc_yield": "PASS",
+    "trans_stroke": "PASS",
+    "tilt_stroke": "PASS",
+    "svd_cond": "PASS"
+  },
+  "all_gates_pass": true
+}

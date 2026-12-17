@@ -1,0 +1,30 @@
+# Python environments & caches
+env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Node / Frontend
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Local agent/IDE metadata & logs
+.agents/
+.claude/
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated CAD binaries & temporary exports
+artifacts/cad/
+*.mp4
+*.webm

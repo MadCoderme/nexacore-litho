@@ -1,0 +1,12 @@
+n_mc_trials: 200
+decenter_tol_um: 25.0
+spacing_tol_um: 25.0
+tilt_tol_deg: 0.015
+figure_error_nm: 6.0
+interferometer_noise_nm: 3.0
+tikhonov_lambda: 0.005
+n_align_iters: 3
+active_compensators: ["M2", "Barrel_Z"]
+wavelength_nm: 266.0
+align_wavelength_nm: 632.8
+wfe_yield_gate_nm: 14.8

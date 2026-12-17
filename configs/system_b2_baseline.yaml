@@ -1,0 +1,36 @@
+# Architecture B2-Catadioptric Shared Baseline Configuration (Single Source of Truth)
+optics_architecture: "catadioptric_fused_silica_mirror"
+glass_material: "Corning_7980_UV_Fused_Silica"
+ar_coating_reflectivity_pct: 0.25
+alignment_architecture: "off_axis_dedicated_invar_bridge"
+baseline_offset_mm: 35.0
+bridge_material: "Invar-36"
+cte_ppm_per_k: 1.2
+
+wavelength_nm: 266.0
+align_wavelength_nm: 632.8
+inspect_wavelength_nm: 532.0
+na_image: 0.65
+demagnification: 50.0
+field_size_um: 200.0
+working_distance_min_mm: 10.0
+
+# DMD Specification (Hermetically Re-windowed Fused-Silica DLP7000UV/9500UV class)
+dmd_pitch_um: 10.8
+dmd_cols: 1920
+dmd_rows: 1080
+dmd_tilt_deg: 12.0
+dmd_fill_factor: 0.92
+dmd_max_irradiance_mw_cm2: 2.0
+
+# Target Pass Gates
+gates:
+  rms_wfe_max_nm: 13.3          # lambda / 20 at 266 nm
+  strehl_min: 0.90
+  na_tol: 0.005                 # 0.650 +/- 0.005
+  magnification_tol: 0.5        # 50.0 +/- 0.5x
+  telecentricity_max_deg: 0.30
+  distortion_max_nm: 15.0
+  min_clearance_mm: 5.0
+  working_distance_min_mm: 10.0
+  max_freeform_departure_um: 100.0

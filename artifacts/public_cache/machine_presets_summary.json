@@ -1,0 +1,349 @@
+{
+  "edu_405_desktop": {
+    "preset_id": "edu_405_desktop",
+    "display_name": "Edu-405 Desktop",
+    "tier": "Educational / Maker",
+    "wavelength_nm": 405.0,
+    "na_image": 0.25,
+    "demagnification": 10.0,
+    "min_dense_cd_nm": 712.8,
+    "min_iso_cd_nm": 555.98,
+    "theoretical_dof_nm": 6480.0,
+    "write_time_min_cm2": 0.908,
+    "bom_total_usd": 2390.0,
+    "bom_items": [
+      {
+        "subsystem": "1. Illumination Source",
+        "description": "UV-LED (405 nm)",
+        "unit_cost_usd": 180.0,
+        "qty": 1,
+        "total_usd": 180.0
+      },
+      {
+        "subsystem": "2. Projection Optics",
+        "description": "Achromatic Objective (NA 0.25)",
+        "unit_cost_usd": 420.0,
+        "qty": 1,
+        "total_usd": 420.0
+      },
+      {
+        "subsystem": "3. Pattern Modulator",
+        "description": "TI DLP4500 (7.56 um, 4.2 kHz)",
+        "unit_cost_usd": 650.0,
+        "qty": 1,
+        "total_usd": 650.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Stepper Leadscrew XY Stage + Aluminum Platen",
+        "unit_cost_usd": 420.0,
+        "qty": 1,
+        "total_usd": 420.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Baseplate (Al-6061)",
+        "unit_cost_usd": 180.0,
+        "qty": 1,
+        "total_usd": 180.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Metrology Bridge (Al-6061)",
+        "unit_cost_usd": 220.0,
+        "qty": 1,
+        "total_usd": 220.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "Autofocus Module (Fixed Z-Focus (Manual))",
+        "unit_cost_usd": 60.0,
+        "qty": 1,
+        "total_usd": 60.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "FPGA Sync Trigger & Motion Controller",
+        "unit_cost_usd": 260.0,
+        "qty": 1,
+        "total_usd": 260.0
+      }
+    ]
+  },
+  "pro_365_iline": {
+    "preset_id": "pro_365_iline",
+    "display_name": "Pro-365 i-Line Benchtop",
+    "tier": "University / Lab",
+    "wavelength_nm": 365.0,
+    "na_image": 0.45,
+    "demagnification": 20.0,
+    "min_dense_cd_nm": 356.89,
+    "min_iso_cd_nm": 278.37,
+    "theoretical_dof_nm": 1802.5,
+    "write_time_min_cm2": 0.706,
+    "bom_total_usd": 62200.0,
+    "bom_items": [
+      {
+        "subsystem": "1. Illumination Source",
+        "description": "High-Power 365 nm LED / Diode",
+        "unit_cost_usd": 9500.0,
+        "qty": 1,
+        "total_usd": 9500.0
+      },
+      {
+        "subsystem": "2. Projection Optics",
+        "description": "Telecentric NA 0.45 Refractive Lens Group",
+        "unit_cost_usd": 16000.0,
+        "qty": 1,
+        "total_usd": 16000.0
+      },
+      {
+        "subsystem": "3. Pattern Modulator",
+        "description": "TI DLP7000UV (13.68 um, 32.5 kHz)",
+        "unit_cost_usd": 8500.0,
+        "qty": 1,
+        "total_usd": 8500.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Crossed-Roller Precision XY Stage + Z-Piezo",
+        "unit_cost_usd": 12000.0,
+        "qty": 1,
+        "total_usd": 12000.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Baseplate (Granite)",
+        "unit_cost_usd": 2800.0,
+        "qty": 1,
+        "total_usd": 2800.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Metrology Bridge (Steel-304)",
+        "unit_cost_usd": 1800.0,
+        "qty": 1,
+        "total_usd": 1800.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Dual-Column Gantry (Steel-304)",
+        "unit_cost_usd": 1500.0,
+        "qty": 1,
+        "total_usd": 1500.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Pneumatic Vibration Isolators (4.0 Hz)",
+        "unit_cost_usd": 1600.0,
+        "qty": 1,
+        "total_usd": 1600.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "Autofocus Module (1-Axis Z-Only)",
+        "unit_cost_usd": 3200.0,
+        "qty": 1,
+        "total_usd": 3200.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "Option-C Off-Axis Alignment Microscope (B=40 mm)",
+        "unit_cost_usd": 2500.0,
+        "qty": 1,
+        "total_usd": 2500.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "FPGA Sync Trigger & Motion Controller",
+        "unit_cost_usd": 2800.0,
+        "qty": 1,
+        "total_usd": 2800.0
+      }
+    ]
+  },
+  "flagship_b2_266": {
+    "preset_id": "flagship_b2_266",
+    "display_name": "Flagship B2-266 Catadioptric",
+    "tier": "Accessible Sub-150 nm Maskless",
+    "wavelength_nm": 266.0,
+    "na_image": 0.65,
+    "demagnification": 50.0,
+    "min_dense_cd_nm": 139.14,
+    "min_iso_cd_nm": 108.53,
+    "theoretical_dof_nm": 629.6,
+    "write_time_min_cm2": 2.06,
+    "bom_total_usd": 121300.0,
+    "bom_items": [
+      {
+        "subsystem": "1. Illumination Source",
+        "description": "266 nm 50 kHz DPSS Laser (Fiber-Coupled)",
+        "unit_cost_usd": 24000.0,
+        "qty": 1,
+        "total_usd": 24000.0
+      },
+      {
+        "subsystem": "2. Projection Optics",
+        "description": "Corning 7980 L1-L4 V-Coat UV Lens Barrel",
+        "unit_cost_usd": 14500.0,
+        "qty": 1,
+        "total_usd": 14500.0
+      },
+      {
+        "subsystem": "2. Projection Optics",
+        "description": "MRF Zerodur Off-Axis Mirrors M1-M2 + Kinematic Mounts",
+        "unit_cost_usd": 17500.0,
+        "qty": 1,
+        "total_usd": 17500.0
+      },
+      {
+        "subsystem": "3. Pattern Modulator",
+        "description": "TI DLP9500UV Quartz (10.8 um, 23.1 kHz)",
+        "unit_cost_usd": 12000.0,
+        "qty": 1,
+        "total_usd": 12000.0
+      },
+      {
+        "subsystem": "3. Pattern Modulator",
+        "description": "Dual-DMD Programmable Pupil Shaper (SMO)",
+        "unit_cost_usd": 4500.0,
+        "qty": 1,
+        "total_usd": 4500.0
+      },
+      {
+        "subsystem": "3. Pattern Modulator",
+        "description": "Rotating Fused-Silica Speckle Diffuser",
+        "unit_cost_usd": 2000.0,
+        "qty": 1,
+        "total_usd": 2000.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Closed-Loop Linear XY + 3-Axis Piezo Chuck + Low-Abbe Scale",
+        "unit_cost_usd": 15000.0,
+        "qty": 1,
+        "total_usd": 15000.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Baseplate (Granite)",
+        "unit_cost_usd": 2800.0,
+        "qty": 1,
+        "total_usd": 2800.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Metrology Bridge (Invar-36)",
+        "unit_cost_usd": 5200.0,
+        "qty": 1,
+        "total_usd": 5200.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Dual-Column Gantry (Steel-304)",
+        "unit_cost_usd": 1500.0,
+        "qty": 1,
+        "total_usd": 1500.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "Pneumatic Vibration Isolators (2.0 Hz)",
+        "unit_cost_usd": 3600.0,
+        "qty": 1,
+        "total_usd": 3600.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "Autofocus Module (3-Axis (Z, Rx, Ry))",
+        "unit_cost_usd": 5200.0,
+        "qty": 1,
+        "total_usd": 5200.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "Option-C Off-Axis Alignment Microscope (B=35 mm)",
+        "unit_cost_usd": 4500.0,
+        "qty": 1,
+        "total_usd": 4500.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "Water-Cooled Coldplate Loop & Chiller",
+        "unit_cost_usd": 2800.0,
+        "qty": 1,
+        "total_usd": 2800.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "ISO-3 ULPA + AMC Carbon Filtration (NH3=1.0 ppb)",
+        "unit_cost_usd": 3400.0,
+        "qty": 1,
+        "total_usd": 3400.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "FPGA Sync Trigger & Motion Controller",
+        "unit_cost_usd": 2800.0,
+        "qty": 1,
+        "total_usd": 2800.0
+      }
+    ]
+  },
+  "industrial_krf_248": {
+    "preset_id": "industrial_krf_248",
+    "display_name": "Industrial KrF-248 Reference",
+    "tier": "Fab Production Scanner",
+    "wavelength_nm": 248.0,
+    "na_image": 0.85,
+    "demagnification": 4.0,
+    "min_dense_cd_nm": 99.2,
+    "min_iso_cd_nm": 77.38,
+    "theoretical_dof_nm": 343.3,
+    "write_time_min_cm2": 0.025,
+    "bom_total_usd": 5500000.0,
+    "bom_items": [
+      {
+        "subsystem": "1. Illumination Source",
+        "description": "248 nm KrF Excimer Laser (4 kHz) + Beam Delivery",
+        "unit_cost_usd": 1450000.0,
+        "qty": 1,
+        "total_usd": 1450000.0
+      },
+      {
+        "subsystem": "2. Projection Optics",
+        "description": "High-NA 0.85 Multi-Element Lens Column",
+        "unit_cost_usd": 1950000.0,
+        "qty": 1,
+        "total_usd": 1950000.0
+      },
+      {
+        "subsystem": "3. Pattern Modulator",
+        "description": "Physical 6-inch Quartz Reticle (4x Scanner)",
+        "unit_cost_usd": 580000.0,
+        "qty": 1,
+        "total_usd": 580000.0
+      },
+      {
+        "subsystem": "3. Pattern Modulator",
+        "description": "Dual-DMD Programmable Pupil Shaper (SMO)",
+        "unit_cost_usd": 120000.0,
+        "qty": 1,
+        "total_usd": 120000.0
+      },
+      {
+        "subsystem": "4. Stage & Frame",
+        "description": "300 mm Dual-Stage Mag-Lev + Zerodur Metrology Frame",
+        "unit_cost_usd": 980000.0,
+        "qty": 1,
+        "total_usd": 980000.0
+      },
+      {
+        "subsystem": "5. Metrology & Env",
+        "description": "Laser Interferometer, SMIF/FOUP, AMC & Thermal Chiller",
+        "unit_cost_usd": 420000.0,
+        "qty": 1,
+        "total_usd": 420000.0
+      }
+    ]
+  }
+}

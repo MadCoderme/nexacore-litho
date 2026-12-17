@@ -1,0 +1,21 @@
+wavelength_nm: 266.0
+na_image: 0.65
+pixel_size_nm: 2.0
+grid_size: 256
+high_res_grid_size: 512
+source_mode: "X-Dipole"
+sigma_in: 0.60
+sigma_out: 0.90
+opening_angle_deg: 35.0
+polarization: "TE"
+imaging_model: "Vector"
+pupil_mode: "Target-Spec B2 (<13.3 nm)"
+pattern_type: "Dense L/S"
+target_cd_nm: 145.0
+pitch_ratio: 2.0
+defocus_nm: 0.0
+resist_threshold: 0.46
+bossung_defocus_max_nm: 450.0
+bossung_n_defocus: 11
+dose_offsets_pct: [-12.0, -6.0, 0.0, 6.0, 12.0]
+cd_tol_pct: 10.0

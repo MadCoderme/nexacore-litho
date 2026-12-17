@@ -1,0 +1,13 @@
+{
+  "leveling_mode": "3-Axis (Z, Rx, Ry)",
+  "scan_speed_mm_s": 8.0,
+  "floor_class": "Quiet Lab VC-C",
+  "rms_1axis_z_only_nm": 48.7976228278852,
+  "rms_3axis_z_rx_ry_nm": 1.0464434294808944,
+  "active_rms_nm": 1.0464434294808944,
+  "peak_error_nm": 1.9682932229982413,
+  "gate_statuses": {
+    "focus_rms": "PASS"
+  },
+  "all_gates_pass": true
+}

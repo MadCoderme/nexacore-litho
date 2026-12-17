@@ -1,0 +1,50 @@
+{
+  "Recommended Baseline": {
+    "scenario_name": "Recommended Baseline",
+    "post_wfe_nm": 13.317,
+    "post_strehl": 0.9058,
+    "f1_hz": 323.15,
+    "rms_vibration_nm": 0.07,
+    "option_c_drift_eff_nm": 0.67,
+    "overlay_3s_nm": 23.01,
+    "post_design_epe_nm": 9.14,
+    "post_design_topology": "INTACT",
+    "all_gates_pass": true
+  },
+  "Aluminum Budget Frame": {
+    "scenario_name": "Aluminum Budget Frame",
+    "post_wfe_nm": 26.678,
+    "post_strehl": 0.6723,
+    "f1_hz": 390.05,
+    "rms_vibration_nm": 0.1,
+    "option_c_drift_eff_nm": 391.81,
+    "overlay_3s_nm": 69.05,
+    "post_design_epe_nm": 9.38,
+    "post_design_topology": "BRIDGED HOLES",
+    "all_gates_pass": false
+  },
+  "No Isolators (Workshop VC-A)": {
+    "scenario_name": "No Isolators (Workshop VC-A)",
+    "post_wfe_nm": 13.317,
+    "post_strehl": 0.9058,
+    "f1_hz": 274.68,
+    "rms_vibration_nm": 62.237,
+    "option_c_drift_eff_nm": 0.67,
+    "overlay_3s_nm": 190.36,
+    "post_design_epe_nm": 10.58,
+    "post_design_topology": "BRIDGED HOLES",
+    "all_gates_pass": false
+  },
+  "Thermal Runaway (No Coldplates, 8 hr)": {
+    "scenario_name": "Thermal Runaway (No Coldplates, 8 hr)",
+    "post_wfe_nm": 52.681,
+    "post_strehl": 0.2126,
+    "f1_hz": 323.15,
+    "rms_vibration_nm": 0.07,
+    "option_c_drift_eff_nm": 51.88,
+    "overlay_3s_nm": 167.09,
+    "post_design_epe_nm": 13.17,
+    "post_design_topology": "OPEN CIRCUIT",
+    "all_gates_pass": false
+  }
+}

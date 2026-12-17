@@ -1,0 +1,48 @@
+preset_id: industrial_krf_248
+display_name: Industrial KrF-248 Reference
+tier: Fab Production Scanner
+description: >
+  Production 248 nm KrF excimer 4x projection scanner benchmark with NA 0.85 all-refractive lens column,
+  6-inch quartz reticle stage, Zerodur metrology frame, 300 mm dual wafer stage, and FOUP handler.
+wavelength_nm: 248.0
+source_type: 248 nm KrF Excimer Laser (4 kHz)
+bandwidth_nm: 0.0005
+source_power_mw: 20000.0
+na_image: 0.85
+demagnification: 4.0
+optics_architecture: all_refractive_krf_projection
+baseline_rms_wfe_nm: 4.5
+working_distance_mm: 8.0
+wafer_fov_um: 26000.0
+optical_throughput_pct: 84.0
+flare_pct: 0.8
+modulator_type: Physical 6-inch Quartz Reticle (4x Scanner)
+dmd_pixel_um: 0.0
+dmd_max_rate_khz: 0.0
+enable_os3l: false
+oblique_k: 1
+enable_dual_dmd_smo: true
+default_source_mode: Quasar
+sigma_in: 0.60
+sigma_out: 0.90
+scan_speed_mm_s: 350.0
+wafer_size_mm: 300.0
+bridge_material: Zerodur
+gantry_material: Invar-36
+base_material: Granite
+has_isolators: true
+isolator_freq_hz: 1.0
+has_coldplates: true
+has_remote_laser: true
+autofocus_mode: 3-Axis (Z, Rx, Ry)
+has_ulpa_amc: true
+amc_nh3_ppb: 0.3
+delta_t_k: 0.02
+abbe_offset_mm: 1.0
+stage_tracking_1s_nm: 1.2
+align_centroid_1s_nm: 1.5
+fiducial_cal_1s_nm: 1.0
+option_c_baseline_mm: 45.0
+cad_footprint_mm: [2200.0, 1800.0, 2400.0]
+target_cd_nm_label: 90-110 nm
+target_apps: 300 mm High-Volume Foundry CMOS

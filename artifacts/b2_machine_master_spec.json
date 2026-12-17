@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0.0",
+  "architecture": "Architecture B2-Catadioptric (Dry 266 nm Maskless Stepper)",
+  "generated_utc": "2026-11-30 15:07:49 UTC",
+  "overall_validation_pass": true,
+  "optical_column_3d": {
+    "wavelength_nm": 266.0,
+    "na_image": 0.65,
+    "demagnification": 50.00015855946893,
+    "wafer_fov_um": [
+      200.0,
+      200.0
+    ],
+    "wafer_plane": {
+      "vertex_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tilt_rxyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "working_distance_mm": 12.464705121739158,
+    "min_beam_clearance_mm": 10.768383637721794,
+    "bounding_box_mm": 540.8185105662537,
+    "optical_throughput_pct": 75.90468445132707,
+    "max_rms_wfe_nm": 13.008023865264128,
+    "min_strehl": 0.9099094020817511,
+    "max_telecentricity_deg": 0.0028356717405137316,
+    "max_distortion_nm": 7.478332061258877,
+    "lenses": [
+      {
+        "name": "L1",
+        "material": "Corning_7980_UV_Fused_Silica",
+        "n_266nm": 1.4996834240856276,
+        "n_532nm": 1.4607063448921331,
+        "n_632_8nm": 1.4570179296326726,
+        "ar_coating_r_pct_per_surface": 0.25,
+        "clear_diameter_mm": 24.742217385746482,
+        "center_thickness_mm": 6.765353334360001,
+        "edge_thickness_mm": 2.8499642840441757,
+        "air_after_mm": 1.2257567322907061,
+        "front_surface": {
+          "radius_mm": -13.198272431734592,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            12.464705121739158
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "back_surface": {
+          "radius_mm": -12.22873765400111,
+          "enable_even_asphere": false,
+          "conic2": 0.0,
+          "a4_back": 0.0,
+          "a6_back": 0.0,
+          "a8_back": 0.0,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            19.230058456099158
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "L2",
+        "material": "Corning_7980_UV_Fused_Silica",
+        "n_266nm": 1.4996834240856276,
+        "n_532nm": 1.4607063448921331,
+        "n_632_8nm": 1.4570179296326726,
+        "ar_coating_r_pct_per_surface": 0.25,
+        "clear_diameter_mm": 33.392261263267756,
+        "center_thickness_mm": 6.807268541921041,
+        "edge_thickness_mm": 3.532353527584684,
+        "air_after_mm": 1.0447495443952866,
+        "front_surface": {
+          "radius_mm": -33.80101359214535,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            20.455815188389863
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "back_surface": {
+          "radius_mm": -21.976682970065273,
+          "enable_even_asphere": false,
+          "conic2": 0.0,
+          "a4_back": 0.0,
+          "a6_back": 0.0,
+          "a8_back": 0.0,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            27.263083730310903
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "L3",
+        "material": "Corning_7980_UV_Fused_Silica",
+        "n_266nm": 1.4996834240856276,
+        "n_532nm": 1.4607063448921331,
+        "n_632_8nm": 1.4570179296326726,
+        "ar_coating_r_pct_per_surface": 0.25,
+        "clear_diameter_mm": 38.31360035183126,
+        "center_thickness_mm": 5.901187970017356,
+        "edge_thickness_mm": 2.6279670190050064,
+        "air_after_mm": 1.0001987213601318,
+        "front_surface": {
+          "radius_mm": -93.89971361378893,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            28.30783327470619
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "back_surface": {
+          "radius_mm": -37.58739809780021,
+          "enable_even_asphere": false,
+          "conic2": 0.0,
+          "a4_back": 0.0,
+          "a6_back": 0.0,
+          "a8_back": 0.0,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            34.209021244723544
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "L4",
+        "material": "Corning_7980_UV_Fused_Silica",
+        "n_266nm": 1.4996834240856276,
+        "n_532nm": 1.4607063448921331,
+        "n_632_8nm": 1.4570179296326726,
+        "ar_coating_r_pct_per_surface": 0.25,
+        "clear_diameter_mm": 40.320352103967,
+        "center_thickness_mm": 5.883964696819661,
+        "edge_thickness_mm": 2.7518315436233123,
+        "air_after_mm": 27.31794553224558,
+        "front_surface": {
+          "radius_mm": 528.8364298682693,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            35.20921996608368
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "back_surface": {
+          "radius_mm": -76.43420544556975,
+          "enable_even_asphere": true,
+          "conic2": 0.005368336682605047,
+          "a4_back": -3.8689927473266574e-08,
+          "a6_back": -1.4800028657952336e-10,
+          "a8_back": -8.977317170257992e-13,
+          "vertex_xyz_mm": [
+            0.0,
+            0.0,
+            41.09318466290334
+          ],
+          "tilt_rxyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "mirrors": [
+      {
+        "name": "M1",
+        "substrate": "Zerodur",
+        "coating": "Al + MgF2 (R >= 88% @ 266 nm)",
+        "is_aperture_stop": true,
+        "is_fixed_datum": true,
+        "clear_diameter_mm": 41.044813245378485,
+        "radius_mm": 708.7576785417704,
+        "conic": -7.661208106826852,
+        "fold_angle_deg": 9.5,
+        "distance_after_mm": 213.16663337689351,
+        "norm_radius_mm": 25.989679563552958,
+        "max_non_conic_departure_um": 35.4796927794513,
+        "poly_basis": "Zernike",
+        "max_poly_order": 8,
+        "poly_coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          -0.05168511882369998,
+          0.0013699799137184864,
+          0.0,
+          0.0,
+          -0.0006504837346655644,
+          -0.02093509032834479,
+          0.0,
+          3.6684986069360465e-05,
+          -0.00035849310536239794,
+          0.0,
+          0.0,
+          -0.00024994902360043857,
+          -0.005544337204188139,
+          8.292744725487294e-06,
+          0.0,
+          0.0,
+          2.5544832262291478e-05,
+          -0.00011393643210729991,
+          0.0,
+          0.0,
+          -0.00020648002045822755,
+          -0.0008185454741524755,
+          0.0,
+          -4.170434122108452e-06,
+          2.925197912578953e-06,
+          0.0,
+          0.0,
+          9.071354410763297e-06,
+          -2.0457990944152765e-05,
+          0.0,
+          0.0,
+          -9.316377733741273e-05,
+          -3.7695758119284975e-06,
+          5.845399643309054e-07
+        ],
+        "mrf_hsf_rms_max_nm": 0.25,
+        "mrf_msf_rms_max_nm": 0.45,
+        "vertex_xyz_mm": [
+          0.0,
+          0.0,
+          68.41113019514893
+        ],
+        "tilt_rxyz_deg": [
+          -175.25000000000003,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "M2",
+        "substrate": "Zerodur",
+        "coating": "Al + MgF2 (R >= 88% @ 266 nm)",
+        "is_aperture_stop": false,
+        "is_fixed_datum": false,
+        "clear_diameter_mm": 20.325504878562644,
+        "radius_mm": -357.7499433516436,
+        "conic": 7.866053085436934,
+        "fold_angle_deg": -9.5,
+        "distance_after_mm": 540.820502275433,
+        "norm_radius_mm": 11.096428021809434,
+        "max_non_conic_departure_um": 2.8935215326084673,
+        "poly_basis": "Zernike",
+        "max_poly_order": 8,
+        "poly_coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          -0.0029982796191409694,
+          -0.0011086751345669578,
+          0.0,
+          0.0,
+          -0.002459709716925184,
+          -0.0027275469736953834,
+          0.0,
+          3.29982333430987e-05,
+          -5.6285129274095315e-06,
+          0.0,
+          0.0,
+          -0.0017889329392624818,
+          -0.0012879159311863962,
+          -2.0915438160106002e-05,
+          0.0,
+          0.0,
+          2.1125648580050837e-05,
+          6.842301656839247e-06,
+          0.0,
+          0.0,
+          -0.0009460980975774983,
+          -0.0006096972696217213,
+          0.0,
+          -7.405901426320479e-06,
+          -6.466778309028263e-06,
+          0.0,
+          0.0,
+          6.796422476332198e-06,
+          2.567574721014504e-06,
+          0.0,
+          0.0,
+          -0.000285655978755308,
+          -0.0001609014842960261,
+          -1.2405377589917593e-06
+        ],
+        "mrf_hsf_rms_max_nm": 0.25,
+        "mrf_msf_rms_max_nm": 0.45,
+        "vertex_xyz_mm": [
+          0.0,
+          35.18264248823709,
+          -141.83205103264697
+        ],
+        "tilt_rxyz_deg": [
+          4.75,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "dmd_plane": {
+      "modulator_preset": "TI DLP9500UV (10.8 \u00b5m, 23.1 kHz)",
+      "pixel_pitch_um": 10.8,
+      "oblique_scan_k": 8,
+      "oblique_tilt_deg": 7.125016348901798,
+      "scheimpflug_tilt_deg": 4.204659190622783,
+      "max_binary_frame_rate_khz": 23.1,
+      "validated_scan_speed_mm_s": 4.5,
+      "required_dmd_rate_khz": 20.833333333333332,
+      "fpga_sync_latency_us": 0.5,
+      "fpga_sync_error_nm": 2.25,
+      "vertex_xyz_mm": [
+        0.0,
+        35.18264248823709,
+        398.988451242786
+      ],
+      "tilt_rxyz_deg": [
+        4.204659190622783,
+        0.0,
+        0.0
+      ]
+    },
+    "hene_632_8nm_null_reference": {
+      "best_focus_shift_mm": 2.03235848522112,
+      "rms_wfe_nm": 4900.794116184385,
+      "zernike_waves_37": [
+        0.0,
+        0.0,
+        0.0,
+        -7.55028828628992,
+        0.009188596599874144,
+        3.6219915955371107e-12,
+        -5.5875578035963214e-11,
+        0.058235545099752165,
+        14.322325785066019,
+        -2.515644463574329e-11,
+        -0.006868959577168909,
+        0.0033275912782816143,
+        -8.282981592278027e-11,
+        -1.5484898953366244e-11,
+        0.06704374425710682,
+        -0.8750386165280163,
+        0.0023244585175541607,
+        -1.8293536824254275e-11,
+        3.522568001179671e-11,
+        -0.006483530332617228,
+        0.009897860760590547,
+        -3.208117799191612e-12,
+        6.391879213418772e-12,
+        0.019285427020003267,
+        0.08422049799589537,
+        7.517828026770701e-11,
+        0.0007387388159656039,
+        0.0011111736356612984,
+        2.8343350669951528e-11,
+        3.5101920502211836e-11,
+        -0.004233940256740121,
+        -0.0044198713919343866,
+        3.9773975779588966e-11,
+        3.9079964958554925e-11,
+        -0.055355601149981434,
+        -0.09363113534382363,
+        8.427172936983224e-05
+      ]
+    }
+  },
+  "option_c_metrology_bridge": {
+    "bridge_material": "Invar-36",
+    "cte_ppm_per_k": 1.2,
+    "sensor_offset_xyz_mm": [
+      0.0,
+      35.0,
+      12.464705121739158
+    ],
+    "alignment_microscope_nm": 532.0,
+    "autofocus_sensor_nm": 650.0,
+    "enclosure_delta_t_k": 0.1,
+    "thermal_drift_nm": 4.2
+  },
+  "stage_and_mechatronics": {
+    "coarse_xy_travel_mm": [
+      100.0,
+      100.0
+    ],
+    "validated_scan_speed_mm_s": 4.5,
+    "piezo_leveling_axes": [
+      "Z",
+      "Rx",
+      "Ry"
+    ],
+    "piezo_resonance_min_hz": 350.0,
+    "sensor_latency_max_ms": 0.3,
+    "dynamic_focus_rms_nm": 1.0464434294808944,
+    "abbe_height_max_mm": 10.0,
+    "stage_yaw_pitch_max_urad": 0.2,
+    "svd_compensators": [
+      "Barrel_Z_dz_um",
+      "M2_dx_um",
+      "M2_dy_um",
+      "M2_dz_um",
+      "M2_rx_mdeg",
+      "M2_ry_mdeg"
+    ],
+    "svd_condition_number": 58.20343537878937,
+    "m2_hexapod_p95_stroke_um": 83.73934999999994,
+    "m2_hexapod_p95_tilt_deg": 0.024718550000000002
+  },
+  "process_and_mini_environment": {
+    "resist_type": "248 nm KrF CAR",
+    "resist_thickness_nm": 150.0,
+    "barc_thickness_nm": 133.0,
+    "barc_r_sub_pct": 0.3091247850726458,
+    "barc_swing_ratio_pct": 4.75923004689925,
+    "overlay_3s_nm": 26.466817812748314,
+    "node_compatibility": "130 nm CMOS Ready (<30 nm 3\u03c3)",
+    "ulpa_iso_class": "ISO 3-4",
+    "amc_nh3_max_ppb": 2.0,
+    "amc_nh3_baseline_ppb": 1.0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_mode": "266 nm DPSS Laser",
+  "wavelength_nm": 266.0,
+  "spectral_fwhm_nm": 0.01,
+  "incident_angle_deg": 24.71,
+  "optimal_blaze_angle_deg": 24.6,
+  "na_obj": 0.013,
+  "blaze_efficiency_pct": 75.01390861626524,
+  "centroid_offset_deg": 0.005424878052453137,
+  "parseval_rel_err": 0.0,
+  "n_pulses": 400,
+  "speckle_contrast_pct": 1.386008983997187,
+  "dmd_irradiance_mw_cm2": 1.3333333333333335,
+  "wafer_irradiance_mw_cm2": 1897.9690209927662,
+  "gate_statuses": {
+    "blaze_efficiency": "PASS",
+    "centroid_offset": "PASS",
+    "speckle_contrast": "PASS",
+    "dmd_irradiance": "PASS",
+    "wafer_irradiance": "PASS"
+  },
+  "all_gates_pass": true
+}

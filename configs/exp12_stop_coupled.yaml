@@ -1,0 +1,22 @@
+# Experiment 12: Closed-Loop STOP (Structural-Thermal-Optical Performance) Simulator
+preset_name: "B2 Recommended (Invar-36 + Coldplates + Isolators + 3-Axis AF)"
+bridge_material: "Invar-36"
+coldplates_on: true
+remote_laser_on: true
+isolators_on: true
+autofocus_mode: "3-Axis (Z, Rx, Ry)"
+fiducial_recal_on: true
+fiducial_recal_interval_min: 30.0
+soak_time_hr: 4.0
+floor_class: "VC-C"
+gravity_scale: 1.0
+vibration_scale: 1.0
+thermal_scale: 1.0
+use_saved_fea_artifacts: true
+sram_grid_size: 128
+sram_pixel_size_nm: 8.0
+dilt_iterations: 80
+wfe_gate_nm: 14.8
+strehl_gate: 0.88
+overlay_3s_gate_nm: 30.0
+sram_epe_gate_nm: 10.0

@@ -1,0 +1,78 @@
+{
+  "edu_405_desktop": {
+    "preset_id": "edu_405_desktop",
+    "display_name": "Edu-405 Desktop",
+    "total_mass_kg": 13.143,
+    "system_cg_mm": [
+      0.0,
+      24.91,
+      54.81
+    ],
+    "bounding_box_mm": [
+      350.0,
+      300.0,
+      420.0
+    ],
+    "total_clashes": 0,
+    "min_ray_margin_mm": 4.989,
+    "part_count": 15,
+    "bom_total_usd": 2390.0
+  },
+  "pro_365_iline": {
+    "preset_id": "pro_365_iline",
+    "display_name": "Pro-365 i-Line Benchtop",
+    "total_mass_kg": 219.381,
+    "system_cg_mm": [
+      0.0,
+      22.29,
+      94.18
+    ],
+    "bounding_box_mm": [
+      650.0,
+      550.0,
+      814.0
+    ],
+    "total_clashes": 0,
+    "min_ray_margin_mm": 9.472,
+    "part_count": 12,
+    "bom_total_usd": 62200.0
+  },
+  "flagship_b2_266": {
+    "preset_id": "flagship_b2_266",
+    "display_name": "Flagship B2-266 Catadioptric",
+    "total_mass_kg": 423.932,
+    "system_cg_mm": [
+      -0.78,
+      -2.16,
+      59.7
+    ],
+    "bounding_box_mm": [
+      800.0,
+      650.0,
+      1045.0
+    ],
+    "total_clashes": 0,
+    "min_ray_margin_mm": 2.599,
+    "part_count": 19,
+    "bom_total_usd": 121300.0
+  },
+  "industrial_krf_248": {
+    "preset_id": "industrial_krf_248",
+    "display_name": "Industrial KrF-248 Reference",
+    "total_mass_kg": 5462.86,
+    "system_cg_mm": [
+      -0.0,
+      49.76,
+      115.67
+    ],
+    "bounding_box_mm": [
+      2200.0,
+      1800.0,
+      2320.0
+    ],
+    "total_clashes": 0,
+    "min_ray_margin_mm": 51.193,
+    "part_count": 12,
+    "bom_total_usd": 5500000.0
+  }
+}

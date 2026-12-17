@@ -1,0 +1,11 @@
+wavelength_nm: 266.0
+na_image: 0.65
+polish_process: "MRF Superpolished Zerodur"
+n_mirrors: 2
+msf_rms_nm: 0.45
+hsf_rms_nm: 0.25
+psd_slope: 2.2
+spdt_ripple_nm: 0.0
+ghost_flare_pct: 0.0175
+target_cd_nm: 140.0
+grid_size: 256

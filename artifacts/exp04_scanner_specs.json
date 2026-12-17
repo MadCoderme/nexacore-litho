@@ -1,0 +1,33 @@
+{
+  "layout_name": "130 nm 6T SRAM Bitcell",
+  "oblique_k": 8,
+  "tilt_angle_deg": 7.125016348901798,
+  "native_pixel_nm": 216.0,
+  "dmd_preset": "TI DLP9500UV (10.8 \u00b5m, 23.1 kHz)",
+  "scan_speed_mm_s": 4.5,
+  "required_dmd_rate_khz": 20.833333333333332,
+  "dmd_max_rate_khz": 23.1,
+  "fpga_sync_error_nm": 2.25,
+  "pulses_per_pixel_dwell": 2.4000000000000004,
+  "virtual_grid_nm": 27.0,
+  "encoder_jitter_nm": 15.0,
+  "dead_mirror_rate_pct": 0.1,
+  "laser_pulse_noise_pct": 2.0,
+  "oblique_write_time_min": 2.016388888888889,
+  "static_write_time_min": 47.916666666666664,
+  "speedup_factor": 23.763603802176608,
+  "blank_field_ripple_pct": 0.0,
+  "oblique_epe_rms_nm": 9.56243213897937,
+  "static_epe_rms_nm": 24.651465798045603,
+  "oblique_iou": 0.763887399463807,
+  "static_iou": 0.4194538201902424,
+  "gate_statuses": {
+    "virtual_grid": "PASS",
+    "blank_ripple": "PASS",
+    "write_time": "PASS",
+    "oblique_epe": "PASS",
+    "topology": "PASS",
+    "dmd_timing": "PASS"
+  },
+  "all_gates_pass": true
+}

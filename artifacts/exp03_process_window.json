@@ -1,0 +1,25 @@
+{
+  "wavelength_nm": 266.0,
+  "na_image": 0.65,
+  "source_mode": "X-Dipole",
+  "sigma_in": 0.6,
+  "sigma_out": 0.9,
+  "polarization": "TE",
+  "imaging_model": "Vector",
+  "pupil_mode": "Load Exp 1 Artifact",
+  "pupil_rms_nm": 10.811613291325305,
+  "pattern_type": "Dense L/S",
+  "target_cd_nm": 145.0,
+  "measured_cd_nm": 131.08797803981406,
+  "nils": 2.7025394102801332,
+  "contrast": 0.8642488296988702,
+  "overlap_dof_nm": 450.0,
+  "overlap_el_pct": 9.4,
+  "gate_statuses": {
+    "nils": "PASS",
+    "contrast": "PASS",
+    "dof": "PASS",
+    "el": "PASS"
+  },
+  "all_gates_pass": true
+}

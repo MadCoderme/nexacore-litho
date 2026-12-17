@@ -1,0 +1,48 @@
+preset_id: edu_405_desktop
+display_name: Edu-405 Desktop
+tier: Educational / Maker
+description: >
+  Open-hardware 405 nm UV-LED desktop maskless stepper using 2020/4040 Al-6061 extrusions,
+  4x/NA 0.25 achromatic objective, and a TI DLP4500 modulator for MEMS, microfluidics, and PCB prototyping.
+wavelength_nm: 405.0
+source_type: UV-LED (405 nm)
+bandwidth_nm: 12.0
+source_power_mw: 1000.0
+na_image: 0.25
+demagnification: 10.0
+optics_architecture: achromatic_4x_objective
+baseline_rms_wfe_nm: 38.0
+working_distance_mm: 18.0
+wafer_fov_um: 1000.0
+optical_throughput_pct: 62.0
+flare_pct: 4.5
+modulator_type: TI DLP4500 (7.56 um, 4.2 kHz)
+dmd_pixel_um: 7.56
+dmd_max_rate_khz: 4.2
+enable_os3l: true
+oblique_k: 4
+enable_dual_dmd_smo: false
+default_source_mode: Conventional
+sigma_in: 0.0
+sigma_out: 0.70
+scan_speed_mm_s: 2.0
+wafer_size_mm: 50.0
+bridge_material: Al-6061
+gantry_material: Al-6061
+base_material: Al-6061
+has_isolators: false
+isolator_freq_hz: 15.0
+has_coldplates: false
+has_remote_laser: false
+autofocus_mode: Fixed Z-Focus (Manual)
+has_ulpa_amc: false
+amc_nh3_ppb: 15.0
+delta_t_k: 1.5
+abbe_offset_mm: 35.0
+stage_tracking_1s_nm: 450.0
+align_centroid_1s_nm: 250.0
+fiducial_cal_1s_nm: 200.0
+option_c_baseline_mm: 0.0
+cad_footprint_mm: [350.0, 300.0, 420.0]
+target_cd_nm_label: 900-1,500 nm
+target_apps: MEMS, Microfluidics, Bio-Sensors, PCB

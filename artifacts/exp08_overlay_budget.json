@@ -1,0 +1,54 @@
+{
+  "n_mc_trials": 10000,
+  "bridge_material": "Invar-36",
+  "abbe_height_mm": 10.0,
+  "stage_yaw_pitch_urad": 0.2,
+  "rss_3s_nm": 26.275844420303606,
+  "mc_3s_x_nm": 25.759029613481466,
+  "mc_3s_y_nm": 26.466817812748314,
+  "mc_p997_radial_nm": 29.51145839924928,
+  "dominant_contributor": "Wafer CTE & Chuck Runout",
+  "node_compatibility": "130 nm CMOS Ready (<30 nm 3\u03c3)",
+  "contributors": [
+    {
+      "name": "Option-C 532 nm Align Camera",
+      "sigma_1s_nm": 4.0,
+      "variance_pct": 20.8568697314678
+    },
+    {
+      "name": "Option-C Invar-36 Thermal Drift",
+      "sigma_1s_nm": 2.4248711305964283,
+      "variance_pct": 7.664899626314418
+    },
+    {
+      "name": "Stage Abbe Error (h=10 mm)",
+      "sigma_1s_nm": 2.0,
+      "variance_pct": 5.21421743286695
+    },
+    {
+      "name": "Optical Distortion Residual",
+      "sigma_1s_nm": 2.5,
+      "variance_pct": 8.14721473885461
+    },
+    {
+      "name": "Encoder & Piezo Tracking",
+      "sigma_1s_nm": 4.0,
+      "variance_pct": 20.8568697314678
+    },
+    {
+      "name": "Wafer CTE & Chuck Runout",
+      "sigma_1s_nm": 4.041451884327381,
+      "variance_pct": 21.29138785087338
+    },
+    {
+      "name": "Option-C Fiducial Calibration",
+      "sigma_1s_nm": 3.5,
+      "variance_pct": 15.968540888155035
+    }
+  ],
+  "gate_statuses": {
+    "overlay_130nm": "PASS",
+    "overlay_180nm": "PASS"
+  },
+  "all_gates_pass": true
+}

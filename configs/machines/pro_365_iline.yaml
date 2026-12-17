@@ -1,0 +1,48 @@
+preset_id: pro_365_iline
+display_name: Pro-365 i-Line Benchtop
+tier: University / Lab
+description: >
+  Benchtop 365 nm i-line maskless lithography system on a compact granite base with NA 0.45
+  telecentric optics, Steel-304 gantry, DLP7000UV modulator, and 1-axis piezo Z-focus.
+wavelength_nm: 365.0
+source_type: High-Power 365 nm LED / Diode
+bandwidth_nm: 2.0
+source_power_mw: 500.0
+na_image: 0.45
+demagnification: 20.0
+optics_architecture: refractive_iline_telecentric
+baseline_rms_wfe_nm: 22.0
+working_distance_mm: 15.0
+wafer_fov_um: 500.0
+optical_throughput_pct: 70.0
+flare_pct: 3.0
+modulator_type: TI DLP7000UV (13.68 um, 32.5 kHz)
+dmd_pixel_um: 13.68
+dmd_max_rate_khz: 32.5
+enable_os3l: true
+oblique_k: 8
+enable_dual_dmd_smo: false
+default_source_mode: Annular
+sigma_in: 0.35
+sigma_out: 0.75
+scan_speed_mm_s: 6.0
+wafer_size_mm: 100.0
+bridge_material: Steel-304
+gantry_material: Steel-304
+base_material: Granite
+has_isolators: true
+isolator_freq_hz: 4.0
+has_coldplates: false
+has_remote_laser: false
+autofocus_mode: 1-Axis Z-Only
+has_ulpa_amc: false
+amc_nh3_ppb: 8.0
+delta_t_k: 0.5
+abbe_offset_mm: 18.0
+stage_tracking_1s_nm: 45.0
+align_centroid_1s_nm: 30.0
+fiducial_cal_1s_nm: 25.0
+option_c_baseline_mm: 40.0
+cad_footprint_mm: [650.0, 550.0, 820.0]
+target_cd_nm_label: 350-500 nm
+target_apps: RF Filters, Silicon Photonics, MEMS

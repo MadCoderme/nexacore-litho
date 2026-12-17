@@ -1,0 +1,26 @@
+# Part 7A: 3-Axis Piezo Leveling (Z, Rx, Ry)
+leveling_mode: "3-Axis (Z, Rx, Ry)"
+scan_speed_mm_s: 8.0
+wafer_bow_um: 15.0
+local_topo_nm: 120.0
+floor_class: "Quiet Lab VC-C"
+iso_cutoff_hz: 2.5
+piezo_res_hz: 350.0
+piezo_damping: 0.65
+sensor_latency_ms: 0.30
+kp: 0.65
+ki: 180.0
+kd: 0.00015
+field_size_um: 200.0
+# Part 7B: KrF CAR Reaction-Diffusion + PyTorch DILT
+resist_diff_nm: 18.0
+c_dill: 2.2
+dev_threshold: 0.56
+dev_steepness: 22.0
+amc_nh3_ppb: 1.0
+ped_minutes: 15.0
+dilt_iterations: 100
+dilt_lr: 0.12
+pvb_weight: 0.35
+defocus_pvb_nm: 150.0
+layout_name: "130 nm 6T SRAM Bitcell"

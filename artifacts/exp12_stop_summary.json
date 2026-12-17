@@ -1,0 +1,50 @@
+{
+  "preset_name": "B2 Recommended (Invar-36 + Coldplates + Isolators + 3-Axis AF)",
+  "bridge_material": "Invar-36",
+  "coldplates_on": true,
+  "remote_laser_on": true,
+  "isolators_on": true,
+  "autofocus_mode": "3-Axis (Z, Rx, Ry)",
+  "fiducial_recal_on": true,
+  "fiducial_recal_interval_min": 30.0,
+  "soak_time_hr": 4.0,
+  "floor_class": "VC-C",
+  "fea_source_note": "Structural: Exp 10 FEA artifact | Thermal: Exp 11 FEA artifact",
+  "nominal_phase1": {
+    "max_rms_wfe_nm": 13.008023865264128,
+    "min_strehl": 0.9099094020817511,
+    "overlay_3s_nm": 26.466817812748314,
+    "sram_epe_nm": 8.152125279642059,
+    "sram_topology": "INTACT (1 fg / 4 holes)"
+  },
+  "post_stop": {
+    "max_rms_wfe_nm": 13.316988364204915,
+    "mean_rms_wfe_nm": 10.342455050155543,
+    "min_strehl": 0.9057895016922399,
+    "max_telecentricity_deg": 0.002836517717633242,
+    "max_distortion_nm": 7.47469332476826,
+    "overlay_3s_nm": 23.01110455195923,
+    "overlay_p997_nm": 25.934109876158246,
+    "overlay_node_compatibility": "130 nm CMOS Ready (<30 nm 3\u03c3)",
+    "sram_epe_nm": 9.136465324384787,
+    "sram_fg_count": 1,
+    "sram_hole_count": 4,
+    "sram_topology_label": "INTACT"
+  },
+  "perturbations": {
+    "rms_vibration_nm": 0.06956100241046714,
+    "lens_barrel_dt_k": 0.1464880519787509,
+    "corning_7980_dn": 1.4502317145896338e-06,
+    "option_c_drift_raw_nm": 5.3795568168112595,
+    "option_c_drift_effective_nm": 0.6724446021014074,
+    "residual_defocus_center_nm": 9.269250534200488,
+    "residual_defocus_corner_nm": 9.769250534200488
+  },
+  "gate_statuses": {
+    "post_wfe": "PASS",
+    "post_strehl": "PASS",
+    "post_overlay": "PASS",
+    "post_sram": "PASS"
+  },
+  "all_gates_pass": true
+}

@@ -1,0 +1,26 @@
+# Experiment 1: Catadioptric vs. Mirror-Count Off-Axis Freeform Optical Feasibility
+topology: "Catadioptric"       # Options: "Catadioptric", "2-Mirror", "3-Mirror", "4-Mirror"
+freeform_basis: "Zernike"      # Options: "Conic", "Zernike", "Chebyshev"
+max_poly_order: 6              # Max polynomial order (0-15, X-even symmetric)
+na_image: 0.65                 # Target image-side NA (0.45-0.75)
+demagnification: 50.0          # Optical demagnification M (30-80)
+field_size_um: 200.0           # Square wafer FOV size in um (100-350)
+field_grid_n: 3                # 3x3 wafer field evaluation grid
+
+# Optimization parameters
+max_iterations: 80             # Trust-region iteration budget (50-150 recommended)
+num_pupil_rings: 6             # Ray rings per field for evaluation
+
+# Merit function weights
+weights:
+  wfe: 1.0
+  telecentricity: 2.0
+  distortion: 1.5
+  clearance: 5.0
+  working_distance: 3.0
+  freeform_departure: 0.25
+  magnification: 2.0
+
+# Initial off-axis tilt & decenter parameters (degrees / mm)
+off_axis_tilt_deg: 12.0
+decenter_scale_mm: 20.0

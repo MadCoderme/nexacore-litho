@@ -1,0 +1,430 @@
+{
+  "experiment": "exp09_cad_assembly",
+  "architecture": "Architecture B2-Catadioptric (50x Dry 266 nm Maskless Stepper)",
+  "config": {
+    "bridge_material": "Invar-36",
+    "gantry_material": "Steel-304",
+    "granite_width_mm": 800.0,
+    "granite_depth_mm": 650.0,
+    "baseplate_thickness_mm": 120.0,
+    "gantry_wall_thickness_mm": 25.0,
+    "wafer_diameter_mm": 50.0,
+    "abbe_offset_mm": 6.5,
+    "option_c_offset_mm": 35.0,
+    "pupil_shaper_mode": "Motorized 5-Slot Aperture Wheel",
+    "isolator_freq_hz": 2.0,
+    "include_hood": true,
+    "tessellation_tolerance_mm": 0.6,
+    "gates": {
+      "max_ray_clashes": 0,
+      "min_ray_margin_mm": 2.0,
+      "max_abbe_offset_mm": 10.0,
+      "min_option_c_clearance_mm": 5.0
+    }
+  },
+  "optical_reference": {
+    "wavelength_nm": 266.0,
+    "na_image": 0.65,
+    "demagnification": 50.00015855946893,
+    "working_distance_mm": 12.464705121739158,
+    "dmd_vertex_mm": [
+      0.0,
+      35.18264248823709,
+      398.988451242786
+    ],
+    "dmd_oblique_tilt_deg": 7.125016348901798,
+    "dmd_scheimpflug_deg": 4.204659190622783,
+    "option_c_position_mm": [
+      0.0,
+      -35.0,
+      12.464705121739158
+    ]
+  },
+  "metrics": {
+    "total_clashes": 0,
+    "min_ray_margin_mm": 2.598807504565278,
+    "abbe_offset_mm": 6.5,
+    "option_c_clearance_mm": 5.699999999999999,
+    "total_mass_kg": 423.932215813989,
+    "system_cg_mm": [
+      -0.7806818489839232,
+      -2.15636256569961,
+      59.697323482329544
+    ],
+    "bounding_box_mm": [
+      800.0,
+      650.0,
+      1045.0
+    ],
+    "build_time_s": 0.8165025370544754
+  },
+  "gate_statuses": {
+    "ray_clashes": "PASS",
+    "min_ray_margin": "PASS",
+    "abbe_offset": "PASS",
+    "option_c_clearance": "PASS"
+  },
+  "all_gates_pass": true,
+  "subsystems": [
+    {
+      "name": "Granite Metrology Base",
+      "subsystem": "1. Granite Base & Isolators",
+      "material": "Granite",
+      "is_metal_housing": true,
+      "volume_cm3": 62400.0,
+      "mass_kg": 171.6,
+      "cg_mm": [
+        0.0,
+        -0.0,
+        -275.0
+      ]
+    },
+    {
+      "name": "Pneumatic Isolators (4x, 2.0 Hz)",
+      "subsystem": "1. Granite Base & Isolators",
+      "material": "Rubber-Isolator",
+      "is_metal_housing": true,
+      "volume_cm3": 2162.987,
+      "mass_kg": 3.0282,
+      "cg_mm": [
+        -0.0,
+        0.0,
+        -377.5
+      ]
+    },
+    {
+      "name": "XY Crossed-Roller Rails (100x100 mm travel)",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "material": "Steel-304",
+      "is_metal_housing": true,
+      "volume_cm3": 636.48,
+      "mass_kg": 5.0918,
+      "cg_mm": [
+        0.0,
+        -0.0,
+        -202.0
+      ]
+    },
+    {
+      "name": "XY Linear-Motor Carriage & Coils",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "material": "Al-6061",
+      "is_metal_housing": true,
+      "volume_cm3": 4694.08,
+      "mass_kg": 12.674,
+      "cg_mm": [
+        0.0,
+        5.0,
+        -116.87
+      ]
+    },
+    {
+      "name": "Low-Abbe Encoder Scale (h=6.5 mm)",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "material": "Invar-36",
+      "is_metal_housing": true,
+      "volume_cm3": 32.648,
+      "mass_kg": 0.2628,
+      "cg_mm": [
+        -108.68,
+        -5.0,
+        -6.5
+      ]
+    },
+    {
+      "name": "3-Axis Piezo Wafer Chuck (Z, Rx, Ry)",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "material": "Invar-36",
+      "is_metal_housing": true,
+      "volume_cm3": 1078.593,
+      "mass_kg": 8.6827,
+      "cg_mm": [
+        -0.0,
+        -7.69,
+        -12.44
+      ]
+    },
+    {
+      "name": "Silicon Wafer (\u00d850 mm)",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "material": "Silicon",
+      "is_metal_housing": false,
+      "volume_cm3": 1.473,
+      "mass_kg": 0.0034,
+      "cg_mm": [
+        -0.0,
+        0.0,
+        -0.38
+      ]
+    },
+    {
+      "name": "Dual-Column Gantry (Steel-304, t=25 mm)",
+      "subsystem": "3. Structural Gantry & Bridge",
+      "material": "Steel-304",
+      "is_metal_housing": true,
+      "volume_cm3": 11044.2,
+      "mass_kg": 88.3536,
+      "cg_mm": [
+        0.0,
+        -6.19,
+        142.91
+      ]
+    },
+    {
+      "name": "Metrology Bridge (Invar-36)",
+      "subsystem": "3. Structural Gantry & Bridge",
+      "material": "Invar-36",
+      "is_metal_housing": true,
+      "volume_cm3": 3215.83,
+      "mass_kg": 25.8874,
+      "cg_mm": [
+        -0.0,
+        -6.44,
+        125.87
+      ]
+    },
+    {
+      "name": "L1\u2013L4 Precision Lens Barrel (C-Relieved)",
+      "subsystem": "4. L1\u2013L4 Lens Barrel & Optics",
+      "material": "Invar-36",
+      "is_metal_housing": true,
+      "volume_cm3": 12.974,
+      "mass_kg": 0.1044,
+      "cg_mm": [
+        -0.0,
+        -17.52,
+        27.28
+      ]
+    },
+    {
+      "name": "L1\u2013L4 Corning 7980 UV Fused-Silica Lenses",
+      "subsystem": "4. L1\u2013L4 Lens Barrel & Optics",
+      "material": "Corning-7980",
+      "is_metal_housing": false,
+      "volume_cm3": 18.713,
+      "mass_kg": 0.0412,
+      "cg_mm": [
+        0.0,
+        -0.0,
+        26.97
+      ]
+    },
+    {
+      "name": "M1 Zerodur Freeform Mirror (\u00d844.0 mm)",
+      "subsystem": "5. M1/M2 Mirror Mounts",
+      "material": "Zerodur",
+      "is_metal_housing": false,
+      "volume_cm3": 18.284,
+      "mass_kg": 0.0463,
+      "cg_mm": [
+        0.0,
+        -0.51,
+        74.59
+      ]
+    },
+    {
+      "name": "M1 Datum Kinematic Mount",
+      "subsystem": "5. M1/M2 Mirror Mounts",
+      "material": "Steel-304",
+      "is_metal_housing": true,
+      "volume_cm3": 45.241,
+      "mass_kg": 0.3619,
+      "cg_mm": [
+        -0.0,
+        -2.44,
+        95.55
+      ]
+    },
+    {
+      "name": "M2 Zerodur Freeform Mirror (\u00d823.9 mm)",
+      "subsystem": "5. M1/M2 Mirror Mounts",
+      "material": "Zerodur",
+      "is_metal_housing": false,
+      "volume_cm3": 4.496,
+      "mass_kg": 0.0114,
+      "cg_mm": [
+        -0.0,
+        35.61,
+        -147.01
+      ]
+    },
+    {
+      "name": "M2 5-DOF Kinematic Hexapod Mount",
+      "subsystem": "5. M1/M2 Mirror Mounts",
+      "material": "Steel-304",
+      "is_metal_housing": true,
+      "volume_cm3": 96.613,
+      "mass_kg": 0.7729,
+      "cg_mm": [
+        -0.0,
+        35.18,
+        -187.85
+      ]
+    },
+    {
+      "name": "Option-C Metrology Pod (B=35.0 mm)",
+      "subsystem": "6. Option-C Off-Axis Metrology",
+      "material": "Invar-36",
+      "is_metal_housing": true,
+      "volume_cm3": 25.303,
+      "mass_kg": 0.2037,
+      "cg_mm": [
+        0.0,
+        -38.85,
+        80.6
+      ]
+    },
+    {
+      "name": "DLP9500UV DMD (7.13\u00b0 Oblique + 4.20\u00b0 Scheimpflug)",
+      "subsystem": "7. Illumination & Modulator Deck",
+      "material": "Al-6061",
+      "is_metal_housing": true,
+      "volume_cm3": 18.816,
+      "mass_kg": 0.0508,
+      "cg_mm": [
+        0.0,
+        34.52,
+        407.96
+      ]
+    },
+    {
+      "name": "Illumination Deck + 5-Slot Aperture Wheel",
+      "subsystem": "7. Illumination & Modulator Deck",
+      "material": "Al-6061",
+      "is_metal_housing": true,
+      "volume_cm3": 921.569,
+      "mass_kg": 2.4882,
+      "cg_mm": [
+        -121.53,
+        -86.33,
+        476.0
+      ]
+    },
+    {
+      "name": "ULPA + AMC Filter Plenum & Frame",
+      "subsystem": "8. ULPA + AMC Mini-Environment",
+      "material": "Al-6061",
+      "is_metal_housing": true,
+      "volume_cm3": 38617.56,
+      "mass_kg": 104.2674,
+      "cg_mm": [
+        0.0,
+        -0.0,
+        568.33
+      ]
+    }
+  ],
+  "clash_matrix": [
+    {
+      "part_name": "Granite Metrology Base",
+      "subsystem": "1. Granite Base & Isolators",
+      "clash_count": 0,
+      "min_ray_margin_mm": 163.383,
+      "status": "PASS"
+    },
+    {
+      "part_name": "Pneumatic Isolators (4x, 2.0 Hz)",
+      "subsystem": "1. Granite Base & Isolators",
+      "clash_count": 0,
+      "min_ray_margin_mm": 402.115,
+      "status": "PASS"
+    },
+    {
+      "part_name": "XY Crossed-Roller Rails (100x100 mm travel)",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "clash_count": 0,
+      "min_ray_margin_mm": 172.327,
+      "status": "PASS"
+    },
+    {
+      "part_name": "XY Linear-Motor Carriage & Coils",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "clash_count": 0,
+      "min_ray_margin_mm": 60.347,
+      "status": "PASS"
+    },
+    {
+      "part_name": "Low-Abbe Encoder Scale (h=6.5 mm)",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "clash_count": 0,
+      "min_ray_margin_mm": 85.176,
+      "status": "PASS"
+    },
+    {
+      "part_name": "3-Axis Piezo Wafer Chuck (Z, Rx, Ry)",
+      "subsystem": "2. XY Stage & Piezo Chuck",
+      "clash_count": 0,
+      "min_ray_margin_mm": 9.954,
+      "status": "PASS"
+    },
+    {
+      "part_name": "Dual-Column Gantry (Steel-304, t=25 mm)",
+      "subsystem": "3. Structural Gantry & Bridge",
+      "clash_count": 0,
+      "min_ray_margin_mm": 136.872,
+      "status": "PASS"
+    },
+    {
+      "part_name": "Metrology Bridge (Invar-36)",
+      "subsystem": "3. Structural Gantry & Bridge",
+      "clash_count": 0,
+      "min_ray_margin_mm": 6.614,
+      "status": "PASS"
+    },
+    {
+      "part_name": "L1\u2013L4 Precision Lens Barrel (C-Relieved)",
+      "subsystem": "4. L1\u2013L4 Lens Barrel & Optics",
+      "clash_count": 0,
+      "min_ray_margin_mm": 2.599,
+      "status": "PASS"
+    },
+    {
+      "part_name": "M1 Datum Kinematic Mount",
+      "subsystem": "5. M1/M2 Mirror Mounts",
+      "clash_count": 0,
+      "min_ray_margin_mm": 7.712,
+      "status": "PASS"
+    },
+    {
+      "part_name": "M2 5-DOF Kinematic Hexapod Mount",
+      "subsystem": "5. M1/M2 Mirror Mounts",
+      "clash_count": 0,
+      "min_ray_margin_mm": 15.691,
+      "status": "PASS"
+    },
+    {
+      "part_name": "Option-C Metrology Pod (B=35.0 mm)",
+      "subsystem": "6. Option-C Off-Axis Metrology",
+      "clash_count": 0,
+      "min_ray_margin_mm": 11.527,
+      "status": "PASS"
+    },
+    {
+      "part_name": "DLP9500UV DMD (7.13\u00b0 Oblique + 4.20\u00b0 Scheimpflug)",
+      "subsystem": "7. Illumination & Modulator Deck",
+      "clash_count": 0,
+      "min_ray_margin_mm": 12.8,
+      "status": "PASS"
+    },
+    {
+      "part_name": "Illumination Deck + 5-Slot Aperture Wheel",
+      "subsystem": "7. Illumination & Modulator Deck",
+      "clash_count": 0,
+      "min_ray_margin_mm": 54.827,
+      "status": "PASS"
+    },
+    {
+      "part_name": "ULPA + AMC Filter Plenum & Frame",
+      "subsystem": "8. ULPA + AMC Mini-Environment",
+      "clash_count": 0,
+      "min_ray_margin_mm": 212.146,
+      "status": "PASS"
+    }
+  ],
+  "exports": {
+    "step_path": "artifacts/cad/b2_full_machine.step",
+    "stl_path": "artifacts/cad/b2_full_machine.stl",
+    "step_bytes": 1021741,
+    "stl_bytes": 2852584
+  }
+}

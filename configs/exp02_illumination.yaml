@@ -1,0 +1,20 @@
+source_mode: "266 nm DPSS Laser"
+wavelength_nm: 266.0
+spectral_fwhm_nm: 0.01
+dmd_pitch_um: 10.8
+dmd_tilt_deg: 12.0
+dmd_fill_factor: 0.92
+via_radius_frac: 0.08
+incident_angle_deg: 24.71
+na_obj: 0.013
+demagnification: 50.0
+n_mirrors_patch: 32
+n_pulses: 400
+diffuser_roughness_um: 0.6
+diffuser_corr_len_um: 8.0
+source_power_mw: 4.0
+homogenizer_eff: 0.80
+n_reflective_mirrors: 4
+mirror_reflectivity: 0.89
+dmd_active_area_cm2: 2.4
+wafer_field_um: 200.0

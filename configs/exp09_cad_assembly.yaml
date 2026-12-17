@@ -1,0 +1,22 @@
+# Experiment 9: Parametric 3D Machine CAD Assembly & Ray-to-Metal Clash Check
+# Architecture B2-Catadioptric (50x Dry 266 nm Maskless Stepper)
+
+bridge_material: "Invar-36"
+gantry_material: "Steel-304"
+granite_width_mm: 800.0
+granite_depth_mm: 650.0
+baseplate_thickness_mm: 120.0
+gantry_wall_thickness_mm: 25.0
+wafer_diameter_mm: 50.0
+abbe_offset_mm: 6.5
+option_c_offset_mm: 35.0
+pupil_shaper_mode: "Motorized 5-Slot Aperture Wheel"
+isolator_freq_hz: 2.0
+include_hood: true
+tessellation_tolerance_mm: 0.6
+
+gates:
+  max_ray_clashes: 0
+  min_ray_margin_mm: 2.0
+  max_abbe_offset_mm: 10.0
+  min_option_c_clearance_mm: 5.0

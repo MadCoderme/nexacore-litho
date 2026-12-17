@@ -1,0 +1,26 @@
+# Experiment 11: 3D Steady-State & 4-Hour Transient Thermal Soak FEA (B2-Catadioptric)
+bridge_material: "Invar-36"
+mesh_mode: "Fast Interactive"   # "Fast Interactive" or "Fine Verification"
+soak_time_hr: 4.0
+n_time_steps: 16
+ambient_temp_c: 20.0
+
+# Active thermal management
+coldplates_enabled: true
+remote_chilled_laser: true
+ulpa_h_conv_w_m2k: 15.0
+coldplate_h_w_m2k: 2500.0
+base_sink_h_w_m2k: 25.0
+
+# Internal heat sources (Watts)
+xy_motor_power_w: 15.0
+piezo_amp_power_w: 8.0
+laser_head_power_w: 25.0
+remote_laser_power_w: 2.0
+dmd_fpga_power_w: 10.0
+uv_absorption_power_w: 0.5
+
+# Pass/Fail Gates
+gate_lens_dt_max_k: 0.30
+gate_option_c_drift_max_nm: 10.0
+gate_focus_drift_max_nm: 200.0

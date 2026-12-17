@@ -1,0 +1,15 @@
+mesh_fidelity: Fast Interactive
+gantry_material: Invar-36
+column_thickness_mm: 40.0
+bridge_thickness_mm: 40.0
+base_thickness_mm: 120.0
+isolator_cutoff_hz: 2.0
+isolator_damping: 0.15
+bypass_isolators: false
+floor_class: Standard Lab VC-A
+ulpa_fan_on: true
+ulpa_fan_force_rms_n: 0.15
+structural_damping: 0.015
+num_modes: 12
+selected_mode_idx: 1
+deform_exaggeration: 5000.0

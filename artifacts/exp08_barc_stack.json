@@ -1,0 +1,20 @@
+{
+  "wavelength_nm": 266.0,
+  "na_image": 0.65,
+  "substrate_name": "Bare Silicon",
+  "resist_thickness_nm": 150.0,
+  "barc_thickness_nm": 133.0,
+  "opt_barc_1st_min_nm": 57.0,
+  "opt_barc_2nd_min_nm": 133.0,
+  "r_sub_no_barc_pct": 57.5316055175778,
+  "r_sub_current_pct": 0.3091247850726458,
+  "r_sub_worst_within_tol_pct": 0.3442524464203047,
+  "swing_ratio_no_barc_pct": 83.7698295032918,
+  "swing_ratio_with_barc_pct": 4.75923004689925,
+  "gate_statuses": {
+    "r_sub": "PASS",
+    "swing_ratio": "PASS",
+    "r_tol": "PASS"
+  },
+  "all_gates_pass": true
+}

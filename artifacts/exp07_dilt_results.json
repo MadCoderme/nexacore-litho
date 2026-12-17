@@ -1,0 +1,16 @@
+{
+  "layout_name": "130 nm 6T SRAM Bitcell",
+  "dilt_iterations": 100,
+  "raw_epe_nm": 8.94854586129754,
+  "post_dilt_epe_nm": 8.07158836689038,
+  "pvb_nm": 1.2348993288590604,
+  "amc_nh3_ppb": 1.0,
+  "amc_cd_drift_15min_nm": 2.4,
+  "gate_statuses": {
+    "dilt_epe": "PASS",
+    "dilt_pvb": "PASS",
+    "amc_cd_drift": "PASS",
+    "topology": "PASS"
+  },
+  "all_gates_pass": true
+}

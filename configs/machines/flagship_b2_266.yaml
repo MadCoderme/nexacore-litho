@@ -1,0 +1,48 @@
+preset_id: flagship_b2_266
+display_name: Flagship B2-266 Catadioptric
+tier: Accessible Sub-150 nm Maskless
+description: >
+  Architecture B2 flagship: 266.0 nm 50 kHz fiber-coupled DPSS laser, NA 0.65 50x Corning 7980 +
+  MRF Zerodur catadioptric optics, Dual-DMD SMO, OS3L oblique scan, Invar-36 Option-C bridge, and ULPA+AMC.
+wavelength_nm: 266.0
+source_type: 266 nm 50 kHz DPSS Laser (Fiber-Coupled)
+bandwidth_nm: 0.01
+source_power_mw: 200.0
+na_image: 0.65
+demagnification: 50.0
+optics_architecture: catadioptric_fused_silica_mirror
+baseline_rms_wfe_nm: 13.01
+working_distance_mm: 12.46
+wafer_fov_um: 200.0
+optical_throughput_pct: 75.9
+flare_pct: 1.8
+modulator_type: TI DLP9500UV Quartz (10.8 um, 23.1 kHz)
+dmd_pixel_um: 10.8
+dmd_max_rate_khz: 23.1
+enable_os3l: true
+oblique_k: 8
+enable_dual_dmd_smo: true
+default_source_mode: Quasar
+sigma_in: 0.55
+sigma_out: 0.88
+scan_speed_mm_s: 4.5
+wafer_size_mm: 50.0
+bridge_material: Invar-36
+gantry_material: Steel-304
+base_material: Granite
+has_isolators: true
+isolator_freq_hz: 2.0
+has_coldplates: true
+has_remote_laser: true
+autofocus_mode: 3-Axis (Z, Rx, Ry)
+has_ulpa_amc: true
+amc_nh3_ppb: 1.0
+delta_t_k: 0.10
+abbe_offset_mm: 6.5
+stage_tracking_1s_nm: 4.0
+align_centroid_1s_nm: 4.0
+fiducial_cal_1s_nm: 3.5
+option_c_baseline_mm: 35.0
+cad_footprint_mm: [800.0, 650.0, 1045.0]
+target_cd_nm_label: 130-180 nm
+target_apps: 130-180 nm CMOS, GaN MMIC, SOI Photonics, 5G SAW

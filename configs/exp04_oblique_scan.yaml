@@ -1,0 +1,22 @@
+wavelength_nm: 266.0
+na_image: 0.65
+demagnification: 50.0
+dmd_pitch_um: 10.8
+oblique_k: 8
+layout_name: "130 nm 6T SRAM Bitcell"
+source_mode: "Quasar"
+sigma_in: 0.55
+sigma_out: 0.88
+opening_angle_deg: 35.0
+polarization: "Unpolarized"
+encoder_jitter_nm: 15.0
+dead_mirror_rate_pct: 0.10
+laser_pulse_noise_pct: 2.0
+dmd_preset: "TI DLP9500UV (10.8 µm, 23.1 kHz)"
+dmd_max_rate_khz: 23.1
+fpga_sync_latency_us: 0.50
+laser_rep_rate_khz: 50.0
+scan_speed_mm_s: 4.5
+die_size_mm: 10.0
+resist_threshold: 0.40
+pixel_size_nm: 4.0

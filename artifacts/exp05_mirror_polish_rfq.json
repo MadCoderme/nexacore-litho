@@ -1,0 +1,20 @@
+{
+  "polish_process": "MRF Superpolished Zerodur",
+  "wavelength_nm": 266.0,
+  "n_mirrors": 2,
+  "msf_rms_nm": 0.45,
+  "hsf_rms_nm": 0.25,
+  "tis_per_mirror_analytical_pct": 0.05912537496054471,
+  "tis_per_mirror_numerical_pct": 0.059125991737662975,
+  "kirk_flare_pct": 0.13571702464633878,
+  "spdt_comparison_flare_pct": 3.9551291658787644,
+  "nils_ideal": 2.2867243860078896,
+  "nils_flared": 2.2831075183797034,
+  "nils_degradation_pct": 0.15816806128090025,
+  "derived_rfq_max_sigma_per_mirror_nm": 2.3731492154129414,
+  "gate_statuses": {
+    "kirk_flare": "PASS",
+    "nils_degradation": "PASS"
+  },
+  "all_gates_pass": true
+}
